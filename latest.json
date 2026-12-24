@@ -1,21 +1,21 @@
 {
-  "version": "1.20.0",
-  "notes_zh": "- **新增** 设置 → 通用里新增「终端」列表，粘贴文件和图片到这些应用时用完整路径，可以自己添加或移除\n- **修复** 粘贴文件和图片到 Muxy、Otty、cmux、Rio、Wave 等终端时只有文件名，多张图片在 Claude Code 里只认出第一张",
-  "notes_en": "- **New** Settings → General now has a Terminals list: files and images pasted into these apps come in as full paths, and you can add or remove apps\n- **Fix** Pasting files and images into terminals such as Muxy, Otty, cmux, Rio and Wave gave only filenames, so Claude Code recognized only the first of several images",
+  "version": "1.20.1",
+  "notes_zh": "- **新增** 数据页可查看单条记录的占用明细\n- **修复** 文本和链接记录占用空间异常大的问题",
+  "notes_en": "- **New** The Data page shows a storage breakdown for each item.\n- **Fix** Text and link items could take up too much space.",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.0-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.0-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.0-arm64.dmg",
-      "size": 7096621,
-      "sha256": "f39af8c6ae6f652c77a09c9d7df0154fdaccf08e533e4458c4395ee9c796dfbe"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-arm64.dmg",
+      "size": 7117622,
+      "sha256": "27fac2989fa7873c066acf6114be202d5d899c3be6a8988d5e495a2b4f8b4467"
     },
     "x86_64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.0-x86_64.dmg",
-      "size": 7347721,
-      "sha256": "0be724b7e135addc34717bbb506038f68786761a9944e1526d8099d1ee4f16e3"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-x86_64.dmg",
+      "size": 7370576,
+      "sha256": "57e776014ffcf2792a49b6bce3fd86885fa842413308c790cd98897efdeefd9a"
     }
   }
 }
