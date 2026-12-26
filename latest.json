@@ -1,21 +1,21 @@
 {
-  "version": "1.20.1",
-  "notes_zh": "- **新增** 数据页可查看单条记录的占用明细\n- **修复** 文本和链接记录占用空间异常大的问题",
-  "notes_en": "- **New** The Data page shows a storage breakdown for each item.\n- **Fix** Text and link items could take up too much space.",
+  "version": "1.20.2",
+  "notes_zh": "- **新增** 快捷面板可开启「单击直接粘贴到应用」，鼠标悬停即可预览，单击即可粘贴（#104，感谢 @nnkn 的反馈）\n- **优化** 快捷面板设置中的「行为」移到了「标签栏显示的分类」上方\n- **修复** 部分带透明区域的 TIFF 截图无法无损转为 PNG 的问题（#105，感谢 @zoceany 的反馈）",
+  "notes_en": "- **New** Quick Paste now has an option to preview items on hover and paste with a single click (#104, thanks @nnkn for the report).\n- **Improve** Behavior now appears above Tab bar categories in Quick Paste settings.\n- **Fix** Some TIFF screenshots with transparency could not be converted to PNG losslessly (#105, thanks @zoceany for the report).",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-arm64.dmg",
-      "size": 7117622,
-      "sha256": "27fac2989fa7873c066acf6114be202d5d899c3be6a8988d5e495a2b4f8b4467"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-arm64.dmg",
+      "size": 7141062,
+      "sha256": "61fa3638c3f2562c8405ef189129be799ba374cba2fc5b52600f19279c4b3291"
     },
     "x86_64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.1-x86_64.dmg",
-      "size": 7370576,
-      "sha256": "57e776014ffcf2792a49b6bce3fd86885fa842413308c790cd98897efdeefd9a"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-x86_64.dmg",
+      "size": 7401712,
+      "sha256": "9033bd22147f487b4672f85a727c7ea0764732ef135c1734f763e2e92f4d41ad"
     }
   }
 }
