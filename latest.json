@@ -1,21 +1,21 @@
 {
-  "version": "1.20.2",
-  "notes_zh": "- **新增** 快捷面板可开启「单击直接粘贴到应用」，鼠标悬停即可预览，单击即可粘贴（#104，感谢 @nnkn 的反馈）\n- **优化** 快捷面板设置中的「行为」移到了「标签栏显示的分类」上方\n- **修复** 部分带透明区域的 TIFF 截图无法无损转为 PNG 的问题（#105，感谢 @zoceany 的反馈）",
-  "notes_en": "- **New** Quick Paste now has an option to preview items on hover and paste with a single click (#104, thanks @nnkn for the report).\n- **Improve** Behavior now appears above Tab bar categories in Quick Paste settings.\n- **Fix** Some TIFF screenshots with transparency could not be converted to PNG losslessly (#105, thanks @zoceany for the report).",
+  "version": "1.21.0",
+  "notes_zh": "- **新增** 六种配色，默认使用柑橘橙，主窗口、设置、快捷面板、贴边条和接力面板统一使用所选配色\n- **新增** 快捷面板可在「纯列表」「列表加预览」和「悬浮贴边」三种布局间切换，升级引导可同时预览配色和布局\n- **优化** 重新整理设置分组和搜索关键词，设置窗口记住大小和位置，主窗口记住分栏宽度\n- **优化** 调整快捷面板的列表间距、图标和时间显示，「置顶」分类移到最左侧，贴边条横向铺满屏幕可用宽度\n- **优化** 主窗口和快捷面板的记录预览保持一致，列表中按空格可悬浮预览，保留原有布局\n- **优化** 主窗口的记录操作移至右上角，⌘K 操作菜单打开后即可搜索，macOS 26 及以上支持液态玻璃效果\n- **修复** 多选记录时，先松开 ⌘ 或 Shift 再松开鼠标可能误触粘贴\n- **修复** 部分预览、图片缩略图和记录属性未遮盖敏感内容\n- **修复** 测试自动化规则时，桌面偶尔弹出执行和撤销提示\n- **修复** 查看存储空间分类详情时，设置窗口可能被撑得过高（感谢 @zoceany 的贡献）",
+  "notes_en": "- **New** Choose from six accent colors, with Tangerine as the default, across the main window, Settings, Quick Paste, the shelf, and Relay Mode.\n- **New** Switch Quick Paste between List Only, List with Preview, and Floating Shelf. The upgrade guide previews colors and layouts together.\n- **Improve** Settings has reorganized sections and more search keywords. It remembers its window size and position, and the main window remembers column widths.\n- **Improve** Quick Paste has more space between rows, simpler icons, and better-aligned timestamps. Pinned is now the leftmost category, and the shelf spans the available screen width.\n- **Improve** Previews match across the main window and Quick Paste. Pressing Space in a list opens a floating preview without changing the layout.\n- **Improve** Item actions are now at the top right of the main window. The ⌘K menu opens ready for typing and uses Liquid Glass on macOS 26 and later.\n- **Fix** Releasing ⌘ or Shift before the mouse button during multi-selection could paste an item by mistake.\n- **Fix** Some previews, image thumbnails, and item details could expose sensitive content.\n- **Fix** Testing automation rules could trigger desktop notifications with an Undo action.\n- **Fix** Opening a storage category could make the Settings window too tall (thanks @zoceany for the contribution).",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.0-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.0-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-arm64.dmg",
-      "size": 7141062,
-      "sha256": "61fa3638c3f2562c8405ef189129be799ba374cba2fc5b52600f19279c4b3291"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.0-arm64.dmg",
+      "size": 10075423,
+      "sha256": "166273ead28b2e873e1bd1e804a82b3dac972b73225a9d6a6966bd9a3fe54cbb"
     },
     "x86_64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.20.2-x86_64.dmg",
-      "size": 7401712,
-      "sha256": "9033bd22147f487b4672f85a727c7ea0764732ef135c1734f763e2e92f4d41ad"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.0-x86_64.dmg",
+      "size": 10379530,
+      "sha256": "36d8ee66819cfc9c6ba122a88f2bde3ad92b5b01d5989718467d24bc4c41edef"
     }
   }
 }
