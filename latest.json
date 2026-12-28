@@ -1,21 +1,21 @@
 {
-  "version": "1.21.1",
-  "notes_zh": "- **新增 Liquid Glass 原色**。喜欢不带彩色的玻璃效果？在「设置 → 外观 → 强调色」选择「原生透明」，快捷面板的选中标签就会随浅色、深色外观呈现自然的明暗变化。\n- **优化** 调淡快捷面板彩色标签的选中背景，文字和图标保持清晰。\n- **修复** 用左右方向键切换图片瀑布流和其他分类时，选中标签的玻璃滑块会停顿或闪跳（#108，感谢 @gexiaosen 的反馈）。",
-  "notes_en": "- **New: Untinted Liquid Glass**. Choose Native Clear in Settings → Appearance → Accent color for a neutral glass highlight that adapts to Light and Dark Mode in Quick Paste.\n- **Improve** Softer backgrounds for selected Quick Paste tabs keep text and icons easy to read.\n- **Fix** The glass highlight could stutter or jump when using the left and right arrow keys to switch between the image grid and other categories (#108, thanks @gexiaosen for the report).",
+  "version": "1.21.2",
+  "notes_zh": "- **新增** 密码等敏感文字支持按空格预览。再按空格或 Esc 关闭，按住 ⌥ 仍可临时查看。\n- **优化** ⌘K 操作菜单现在能显示更多操作。打开后可直接按字母键执行操作，按 ⌘F 或 / 搜索，按 R 加入接力队列。\n- **优化** 文字预览卡片会根据内容和窗口大小调整尺寸，长文可滚动阅读。不同类型的预览使用相同的弹出动画。\n- **优化** 再次单击已选中的标签会保持当前分类。单击标签之间的空隙，会选中较近的标签。\n- **优化** 快捷面板底栏的粘贴、复制按钮与选中标签使用相同的高亮配色。\n- **修复** 在快捷面板搜索记录后打开 ⌘K 菜单，按空格无法预览当前记录。\n- **修复** 鼠标移到底栏按钮上时，灰色背景会超出按钮边缘。",
+  "notes_en": "- **New** Press Space to preview sensitive text such as passwords. Press Space or Esc to close the preview. You can still hold Option for a quick look.\n- **Improve** The ⌘K menu shows more actions. Use letter shortcuts right away, press ⌘F or / to search, or press R to add a clip to the Relay Queue.\n- **Improve** Text previews adapt to the content and window size. Long text scrolls, and all previews share the same opening animation.\n- **Improve** Clicking the selected tab keeps the current category. Clicking between tabs selects the closer one.\n- **Improve** The Paste and Copy buttons in Quick Paste now match the selected tab’s highlight.\n- **Fix** Space now previews the current clip in the ⌘K menu even after a search in Quick Paste.\n- **Fix** The hover background now stays within the buttons at the bottom of Quick Paste.",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.1-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.1-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.2-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.2-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.1-arm64.dmg",
-      "size": 10080617,
-      "sha256": "68424a17e5d72fcb84bb9353aa432a30a7bcca76f524fa2696c240df40f2efbc"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.2-arm64.dmg",
+      "size": 10091309,
+      "sha256": "2efc69936b535a0f9116264717e9996b475b58cebdb0c4eeee5f8c95a45d303e"
     },
     "x86_64": {
-      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.1-x86_64.dmg",
-      "size": 10391510,
-      "sha256": "110116dd854285c82a0864cbe298672bb48d6946b1bb3b5cd73de68d90375683"
+      "url": "https://www.lifedever.com/PasteMemo/downloads/PasteMemo-1.21.2-x86_64.dmg",
+      "size": 10401816,
+      "sha256": "9248f22401d22a8563388a69e535ef81e42ee7ca684b8fb5292716e2a8e861a6"
     }
   }
 }
