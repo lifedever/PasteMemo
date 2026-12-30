@@ -17,5 +17,26 @@
       "size": 10401816,
       "sha256": "9248f22401d22a8563388a69e535ef81e42ee7ca684b8fb5292716e2a8e861a6"
     }
+  },
+  "beta": {
+    "version": "1.21.3-beta.1",
+    "notes_zh": "- **优化** 快捷面板右下角会随选中记录显示常用操作。选中文件或路径可按 ⌘O 在访达中显示，选中链接可按 ⌘O 打开，选中文字可按 ⌘E 编辑。也可以直接单击提示。\n- **优化** 授予辅助功能权限时直接打开系统设置，不再显示拖入应用的浮窗。",
+    "notes_en": "- **Improve** The quick panel now shows shortcuts for the selected item. Press ⌘O to reveal a file or path in Finder or open a link, and ⌘E to edit text. You can also click the shortcut.\n- **Improve** Granting Accessibility access now takes you directly to System Settings without a floating drag-and-drop window.",
+    "downloads": {
+      "arm64": "https://www.lifedever.com/PasteMemo/beta/downloads/PasteMemo-1.21.3-beta.1-arm64.dmg",
+      "x86_64": "https://www.lifedever.com/PasteMemo/beta/downloads/PasteMemo-1.21.3-beta.1-x86_64.dmg"
+    },
+    "checksums": {
+      "arm64": {
+        "url": "https://www.lifedever.com/PasteMemo/beta/downloads/PasteMemo-1.21.3-beta.1-arm64.dmg",
+        "size": 10013381,
+        "sha256": "a9c418cc9d729489ba4a73ca3f250266add0bb74ce9e684d29a02d4074abd19c"
+      },
+      "x86_64": {
+        "url": "https://www.lifedever.com/PasteMemo/beta/downloads/PasteMemo-1.21.3-beta.1-x86_64.dmg",
+        "size": 10289645,
+        "sha256": "1559234d9abe481c5c84da3fa22573fecb40796d82dd0ae787d52bf9cda6c5b6"
+      }
+    }
   }
 }
